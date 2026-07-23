@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Brew Haven is a modern coffee shop serving fresh coffee, pastries, and memorable experiences."
+    >
+
+    <title>Brew Haven Coffee Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Website header -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                Brew Haven
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation-menu"
+            >
+                ☰
+            </button>
+
+            <nav
+                class="navigation"
+                id="navigation-menu"
+                aria-label="Main navigation"
+            >
+                <ul class="nav-list">
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#about">About</a>
+                    </li>
+
+                    <li>
+                        <a href="#menu">Menu</a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="eyebrow">
+                        Freshly brewed every day
+                    </p>
+
+                    <h1>
+                        Coffee made for meaningful moments
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover handcrafted coffee, fresh pastries,
+                        and a welcoming place where every cup feels
+                        like home.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#menu" class="button button-primary">
+                            Explore Our Menu
+                        </a>
+
+                        <a href="#contact" class="button button-secondary">
+                            Visit Us
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="images/hero-coffee.jpg"
+                        alt="A cup of freshly brewed coffee on a wooden table"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="section about" id="about">
+            <div class="container about-layout">
+                <div class="about-image">
+                    <img
+                        src="images/about-coffee.jpg"
+                        alt="A barista preparing coffee"
+                    >
+                </div>
+
+                <div class="about-content">
+                    <p class="eyebrow">Our story</p>
+
+                    <h2>
+                        More than coffee
+                    </h2>
+
+                    <p>
+                        Brew Haven was created to bring people together
+                        through carefully selected beans, skilled
+                        preparation, and a warm atmosphere.
+                    </p>
+
+                    <p>
+                        Every drink is prepared with attention to detail,
+                        from the first grind to the final pour.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu section -->
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Customer favorites</p>
+
+                    <h2>Our coffee menu</h2>
+
+                    <p>
+                        Choose from our selection of freshly prepared
+                        drinks.
+                    </p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <div class="menu-card-content">
+                            <h3>Espresso</h3>
+
+                            <p>
+                                A rich and concentrated shot with a
+                                smooth finish.
+                            </p>
+
+                            <span class="price">$3.00</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="menu-card-content">
+                            <h3>Cappuccino</h3>
+
+                            <p>
+                                Espresso balanced with steamed milk and
+                                soft foam.
+                            </p>
+
+                            <span class="price">$4.50</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="menu-card-content">
+                            <h3>Caramel Latte</h3>
+
+                            <p>
+                                Creamy espresso with steamed milk and
+                                caramel.
+                            </p>
+
+                            <span class="price">$5.00</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="menu-card-content">
+                            <h3>Cold Brew</h3>
+
+                            <p>
+                                Smooth coffee brewed slowly and served
+                                chilled.
+                            </p>
+
+                            <span class="price">$4.00</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="menu-card-content">
+                            <h3>Mocha</h3>
+
+                            <p>
+                                Espresso mixed with chocolate and
+                                steamed milk.
+                            </p>
+
+                            <span class="price">$5.00</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="menu-card-content">
+                            <h3>Vanilla Iced Coffee</h3>
+
+                            <p>
+                                Chilled coffee with milk, vanilla, and
+                                ice.
+                            </p>
+
+                            <span class="price">$4.50</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features section -->
+        <section class="section features">
+            <div class="container features-grid">
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">
+                        ☕
+                    </span>
+
+                    <h3>Quality coffee</h3>
+
+                    <p>
+                        Carefully sourced beans prepared by experienced
+                        baristas.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">
+                        🥐
+                    </span>
+
+                    <h3>Fresh pastries</h3>
+
+                    <p>
+                        A daily selection of pastries made to complement
+                        your drink.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">
+                        🤎
+                    </span>
+
+                    <h3>Warm atmosphere</h3>
+
+                    <p>
+                        A comfortable space for work, conversation, and
+                        relaxation.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="section contact" id="contact">
+            <div class="container contact-layout">
+                <div class="contact-information">
+                    <p class="eyebrow">Visit Brew Haven</p>
+
+                    <h2>
+                        Your next cup is waiting
+                    </h2>
+
+                    <p>
+                        Stop by for your morning coffee, an afternoon
+                        break, or a quiet place to work.
+                    </p>
+
+                    <address>
+                        <p>
+                            <strong>Address:</strong>
+                            24 Coffee Street, Beirut
+                        </p>
+
+                        <p>
+                            <strong>Phone:</strong>
+                            <a href="tel:+9611123456">
+                                +961 1 123 456
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            <a href="mailto:hello@brewhaven.com">
+                                hello@brewhaven.com
+                            </a>
+                        </p>
+                    </address>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="button button-primary"
+                    >
+                        Send Message
+                    </button>
+
+                    <p
+                        class="form-message"
+                        id="form-message"
+                        role="status"
+                    ></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>
+                &copy; <span id="current-year"></span>
+                Brew Haven. All rights reserved.
+            </p>
+
+            <a href="#home">Back to top</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
